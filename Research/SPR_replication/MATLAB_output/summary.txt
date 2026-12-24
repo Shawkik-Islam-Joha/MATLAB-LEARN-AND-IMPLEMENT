@@ -1,0 +1,2 @@
+RI fit R2 0.97490342; residual SE 0.964660 deg
+Field RI 1.360, theta 75.080169 deg, amplitude PD 185.878152 nm, intensity PD 92.939076 nm
